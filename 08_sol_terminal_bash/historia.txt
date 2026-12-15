@@ -1,0 +1,78 @@
+    1  pwd
+    2  ls
+    3  mkdir -p lista_bash
+    4  cd lista_bash
+    5  pwd
+    6  cd ..
+    7  pwd
+    8  cd lista_bash
+    9  pwd
+   10  mkdir dane
+   11  ls
+   12  touch notatka.txt
+   13  echo "Eksperyment fizyczny" > notatka.txt
+   14  cat notatka.txt
+   15  echo "Pomiar numer 1" >> notatka.txt
+   16  echo "Temperatura: 20 C" >> notatka.txt
+   17  cat notatka.txt
+   18  echo "Pomiar numer 2: 27 C" >> notatka.txt
+   19  cat notatka.txt
+   20  cp notatka.txt dane/kopia.txt
+   21  mv dane/kopia.txt dane/eksperyment.txt
+   22  ls -l dane
+   23  cat dane/eksperyment.txt
+   24  ls dane/*.txt
+   25  echo 20 > droga.txt
+   26  echo 5 > czas.txt
+   27  cat droga.txt
+   28  cat czas.txt
+   29  d=$(cat droga.txt)
+   30  t=$(cat czas.txt)
+   31  echo $d
+   32  echo $t
+   33  v=$((d / t))
+   34  echo "Predkosc: $v m/s"
+   35  echo "Start"; sleep 2; echo "Czekaj"; sleep 2; echo "Pobudka"
+   36  clear
+   37  nano eksperyment.sh
+   38  bash eksperyment.sh
+   39  chmod u+x eksperyment.sh
+   40  ./eksperyment.sh
+   41  nano eksperyment.sh
+   42  cat eksperyment.sh
+   43  ./eksperyment.sh
+   44  clear
+   45  for i in 1 2 3; do     echo "Pomiar $i"; done
+   46  mkdir -p pomiary
+   47  for i in {01..99} 100; do     touch "pomiary/$i.txt"; done
+   48  ls pomiary
+   49  ls -1 pomiary | wc -l
+   50  nano parzyste.sh
+   51  chmod u+x parzyste.sh
+   52  ./parzyste.sh
+   53  cat parzyste.txt
+   54  clear
+   55  nano rakieta.sh
+   56  chmod u+x rakieta.sh
+   57  ./rakieta.sh
+   58  nano rakieta.sh
+   59  cat rakieta.sh
+   60  chmod u+x rakieta.sh
+   61  ./rakieta.sh
+   62  clear
+   63  nano dane.sh
+   64  chmod u+x dane.sh
+   65  ./dane.sh
+   66  cat dane.txt
+   67  cd ..
+   68  zip -r lista_bash.zip lista_bash
+   69  history > historia.txt
+    1  mv historia.txt historia1.txt
+    2  unzip -q lista_bash.zip
+    3  cd lista_bash
+    4  cat dane.sh
+    5  ./dane.sh
+    6  cat dane.txt
+    7  cd ..
+    8  zip -r lista_bash.zip lista_bash
+    9  history > historia2.txt
